@@ -1,0 +1,70 @@
+{
+  "disks": [
+    {
+      "index": 0,
+      "path": "\\\\.\\PhysicalDrive0",
+      "serial": "0000fc562421b97b",
+      "vendor": "AMD-RAID",
+      "product": "Array 1",
+      "bus_type": "RAID"
+    },
+    {
+      "index": 1,
+      "path": "\\\\.\\PhysicalDrive1",
+      "serial": "0000a7c16ae87feb",
+      "vendor": "AMD-RAID",
+      "product": "Array 3",
+      "bus_type": "RAID"
+    },
+    {
+      "index": 2,
+      "path": "\\\\.\\PhysicalDrive2",
+      "serial": "0000e65f5dd8874d",
+      "vendor": "AMD-RAID",
+      "product": "Array 2",
+      "bus_type": "RAID"
+    }
+  ],
+  "smbios": {
+    "system_uuid": "8AE0F700-434C-117B-4F92-FC34DB81A904",
+    "system_serial": "Default string",
+    "system_manufacturer": "Gigabyte Technology Co., Ltd.",
+    "system_product": "B550 EAGLE WIFI6",
+    "baseboard_serial": "Default string",
+    "baseboard_manufacturer": "Gigabyte Technology Co., Ltd.",
+    "baseboard_product": "B550 EAGLE WIFI6",
+    "chassis_serial": "Default string",
+    "bios_serial": "Default string",
+    "cpu_serial": "To Be Filled By O.E.M."
+  },
+  "nics": [
+    {
+      "description": "Realtek PCIe GbE Family Controller",
+      "mac_address": "00:E0:4C:7B:4F:FC",
+      "if_type": 6
+    },
+    {
+      "description": "Realtek 8851BE Wireless LAN WiFi 6 PCI-E NIC #3",
+      "mac_address": "A2:36:1B:ED:49:E8",
+      "if_type": 71
+    },
+    {
+      "description": "Realtek 8851BE Wireless LAN WiFi 6 PCI-E NIC #5",
+      "mac_address": "AE:36:1B:ED:49:E8",
+      "if_type": 71
+    },
+    {
+      "description": "Realtek 8851BE Wireless LAN WiFi 6 PCI-E NIC",
+      "mac_address": "AC:36:1B:ED:49:E8",
+      "if_type": 71
+    },
+    {
+      "description": "Bluetooth Device (Personal Area Network)",
+      "mac_address": "AC:36:1B:ED:0E:54",
+      "if_type": 6
+    }
+  ],
+  "machine_guid": "99ec622d-3011-4d69-94e6-bf7d6ba645c8",
+  "computer_name": "DESKTOP-T06BR4G",
+  "composite_hash": "92c7d2fec5fae6ff"
+}
